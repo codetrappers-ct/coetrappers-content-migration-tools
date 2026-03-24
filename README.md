@@ -1,12 +1,12 @@
-# Coetrappers Content Migration Tools
+# Codetrappers Content Migration Tools
 
-`coetrappers-content-migration-tools` is a migration tooling starter for the Coetrappers project set.
+`codetrappers-content-migration-tools` is a migration tooling starter for the Codetrappers project set.
 CLI-oriented helpers for preparing and mapping content migrations.
 The codebase is scaffolded to be a clean starting point, not a complete production feature.
 
 ## Project Summary
 
-- Slug: `coetrappers-content-migration-tools`
+- Slug: `codetrappers-content-migration-tools`
 - Type: Migration tooling starter
 - Focus: migration, content, cli
 
